@@ -1,27 +1,46 @@
 @import "tailwindcss";
 
-/* 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-primary-green: hsl(172, 67%, 45%);
+  --color-neutral-green: hsl(183, 100%, 15%);
+  --color-neutral-grey-500: hsl(186, 14%, 43%);
+  --color-neutral-grey-400: hsl(184, 14%, 56%);
+  --color-neutral-grey-200: hsl(185, 41%, 84%);
+  --color-neutral-grey-50: hsl(189, 47%, 97%);
+  --color-white: hsl(0, 100%, 100%);
+
+  --color-primary: var(--color-primary-green);
+  --color-secondary: var(--color-neutral-green);
+  --color-background: var(--color-white);
+  --color-foreground: var(--color-neutral-green);
+
+  --color-green-400: var(--color-primary-green);
+  --color-green-900: var(--color-neutral-green);
+  --color-gray-500: var(--color-neutral-grey-500);
+  --color-gray-400: var(--color-neutral-grey-400);
+  --color-gray-200: var(--color-neutral-grey-200);
+  --color-gray-50: var(--color-neutral-grey-50);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* Prevent overscroll and control touch behavior */
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-} */
+  overscroll-behavior: none;
+  overscroll-behavior-y: none;
+  overscroll-behavior-x: none;
+  /* Prevent touch actions that cause dragging */
+  touch-action: pan-y;
+}
+
+/* Remove number input arrows/spinners */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
