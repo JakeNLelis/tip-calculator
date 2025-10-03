@@ -22,24 +22,20 @@
   --color-gray-50: var(--color-neutral-grey-50);
 }
 
-/* Prevent overscroll and control touch behavior */
 html,
 body {
   overscroll-behavior: none;
   overscroll-behavior-y: none;
   overscroll-behavior-x: none;
-  /* Prevent touch actions that cause dragging */
   touch-action: pan-y;
 }
 
-/* Remove number input arrows/spinners */
 input[type="number"]::-webkit-outer-spin-button,
 input[type="number"]::-webkit-inner-spin-button {
   -webkit-appearance: none;
   margin: 0;
 }
 
-/* Firefox */
 input[type="number"] {
   -moz-appearance: textfield;
   appearance: textfield;
